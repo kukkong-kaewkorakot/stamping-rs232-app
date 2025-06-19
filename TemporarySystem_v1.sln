@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemporarySystem_v1", "TemporarySystem_v1\TemporarySystem_v1.csproj", "{CDEC1416-8575-4F8E-9A34-A417479AEAE5}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Stamping Setup", "Stamping Setup\Stamping Setup.vdproj", "{F23691F0-94E6-4DA2-90C5-B9567E3C7F02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CDEC1416-8575-4F8E-9A34-A417479AEAE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDEC1416-8575-4F8E-9A34-A417479AEAE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDEC1416-8575-4F8E-9A34-A417479AEAE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDEC1416-8575-4F8E-9A34-A417479AEAE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F23691F0-94E6-4DA2-90C5-B9567E3C7F02}.Debug|Any CPU.ActiveCfg = Debug
+		{F23691F0-94E6-4DA2-90C5-B9567E3C7F02}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7329E01-390F-4A1E-A94A-520060688623}
+	EndGlobalSection
+EndGlobal
